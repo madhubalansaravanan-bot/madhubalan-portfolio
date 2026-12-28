@@ -63,7 +63,7 @@ if (contactForm) {
     const email = String(data.get('email') || '').trim();
     const subject = String(data.get('subject') || 'Portfolio enquiry').trim();
     const message = String(data.get('message') || '').trim();
-    const recipient = 'YOUR_EMAIL_ADDRESS@example.com';
+    const recipient = 'madhubalansaravanan@gmail.com';
     const body = `Name: ${name}\\nEmail: ${email}\\n\\n${message}`;
     const status = document.querySelector('#form-status');
     if (recipient === 'YOUR_EMAIL_ADDRESS@example.com') {
